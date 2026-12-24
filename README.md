@@ -367,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/naik03shashank/naik03shashank-code-solutions/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/naik03shashank/naik03shashank-code-solutions/tree/master/0048-rotate-image) |
+| [0319-bulb-switcher](https://github.com/naik03shashank/naik03shashank-code-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/naik03shashank/naik03shashank-code-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/naik03shashank/naik03shashank-code-solutions/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/naik03shashank/naik03shashank-code-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -940,4 +941,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/naik03shashank/naik03shashank-code-solutions/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/naik03shashank/naik03shashank-code-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
